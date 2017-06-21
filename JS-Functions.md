@@ -1,3 +1,7 @@
+# JS functions
+
+Thinking here about the big things the map will have to do and how they'll be structured.
+
 ## locate
 input: text data from the search bar for the geocoder
 

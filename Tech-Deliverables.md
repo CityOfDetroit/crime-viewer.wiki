@@ -1,52 +1,54 @@
-# Iteration 1 (4 weeks, ending 7/28)
+# Tech Deliverables Roadmap
 
-## Core components
+## Iteration 1 (4 weeks, ending 7/28)
 
-‐ Map: points and choropleth, legend, tooltips, and search by street address
-‐ Data visuals: tables, summary stats, and charts
-‐ Narrative: “About” page, “Welcome” view with data disclaimer, or similar
+### Core components
 
-## Filtering (basic)
+- Map: points and choropleth, legend, tooltips, and search by street address
+- Data visuals: tables, summary stats, and charts
+- Narrative: “About” page, “Welcome” view with data disclaimer, or similar
 
-‐ Category: nested incident types determined by DPD
-‐ Temporal: month, day of week, and time of day
-‐ Area: neighborhood, precinct, council district, and city
+### Filtering (basic)
 
-## Data export and print (basic)
+- Category: nested incident types determined by DPD
+- Temporal: month, day of week, and time of day
+- Area: neighborhood, precinct, council district, and city
 
-‐ Link to original Socrata source and download csv of whole dataset
-‐ Ability to print static summary views
+### Data export and print (basic)
 
-# Iteration 2 (4 weeks)
+- Link to original Socrata source and download csv of whole dataset
+- Ability to print static summary views
 
-## Incorporate feedback from user testing
+## Iteration 2 (4 weeks)
 
-‐ May include: clarifying content in map tooltips, adjusting symbology, etc
+### Incorporate feedback from user testing
 
-## Filtering (enhanced, as requested)
+- May include: clarifying content in map tooltips, adjusting symbology, etc
 
-‐ Draw your own polygon
-‐ Custom time ranges
-‐ Comparative analysis
+### Filtering (enhanced, as requested)
 
-## Data export and print (enhanced)
+- Draw your own polygon
+- Custom time ranges
+- Comparative analysis
 
-‐ Link to and download filtered views of data
-‐ Improve content, style and layout of print views
-‐ Add filtering parameters to URL for sharing online
+### Data export and print (enhanced)
 
-## Mobile design
+- Link to and download filtered views of data
+- Improve content, style and layout of print views
+- Add filtering parameters to URL for sharing online
 
-‐ Improve default content layouts and styles for mobile users
+### Mobile design
 
-# Iteration 3 (2 weeks)
+- Improve default content layouts and styles for mobile users
 
-## Incorporate feedback from user testing
+## Iteration 3 (2 weeks)
 
-## Prepare app for production / public launch
+### Incorporate feedback from user testing
 
-‐ Write tests and documentation, minify and bundle code
-‐ Coordinate with web team or others to host files and serve the app
+### Prepare app for production / public launch
+
+- Write tests and documentation, minify and bundle code
+- Coordinate with web team or others to host files and serve the app
 
 Communication
 
